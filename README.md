@@ -64,7 +64,15 @@ The dataset contains 502 student records and 11 original columns covering demogr
 
 # 5. Data Cleaning & Preparation (SQL Server)
 
+SQL Server Management Studio was used to clean, transform, and explore the dataset before developing the Tableau visualisations.
 
+### 5.1 Database Creation and Data Inspection
+
+```CREATE DATABASE [Tableau Project 1];
+USE [Tableau Project 1];
+SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+```
 
 
 # 6. Data Visualisation & Dashboard Development (Tableau)
