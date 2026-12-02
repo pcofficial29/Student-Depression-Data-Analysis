@@ -35,7 +35,12 @@ The primary objectives of this project are:
 
 # 3. Tools & Technologies
 
-
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Initial dataset inspection and data understanding |
+| SQL Server | Database creation and data management |
+| SQL Server Management Studio (SSMS) | Data cleaning, transformation, and exploratory SQL analysis |
+| Tableau | Data visualisation, chart development, and dashboard creation |
 
 # 4. Dataset Description
 
@@ -43,43 +48,23 @@ The dataset contains 502 student records and 11 original columns covering demogr
 
 ### Dataset Columns
 
-
+| Column | Description |
+|---|---|
+| Gender | Gender of the student |
+| Age | Age of the student |
+| Academic Pressure | Academic pressure level (1–5) |
+| Study Satisfaction | Study satisfaction level (1–5) |
+| Sleep Duration | Daily sleep-duration category |
+| Dietary Habits | Student dietary habits |
+| Have_you_ever_had_suicidal_thoughts | Indicates whether the student has experienced suicidal thoughts |
+| Study Hours | Number of hours spent studying |
+| Financial Stress | Financial stress level (1–5) |
+| Family History of Mental Illness | Indicates family history of mental illness |
+| Depression | Depression status (Yes/No) |
 
 # 5. Data Cleaning & Preparation (SQL Server)
 
-SQL Server Management Studio was used to clean, transform, and explore the dataset before developing the Tableau visualisations.
 
-### 5.1 Database Creation and Data Inspection
-
-
-### 5.2 Gender Column Cleaning
-
-
-### 5.3 Age Column Analysis and Age Group Creation 
-
-
-### 5.4 Column Distribution Analysis
-Used SQL aggregate functions and GROUP BY statements to understand the distribution of different variables.
-
-
-### 5.5 Adding an Index Column
-Created an additional identity column to assign a unique sequential number to each record.
-
-
-### 5.6 Depression Column Transformation
-Changed the data type of the Depression column and standardised its values.
-
-- 0 → No
-
-- 1 → Yes
-
-
-
-### 5.7 Database Server Information
-
-Retrieved the SQL Server instance name for database environment verification.
-
-SELECT @@SERVERNAME AS ServerName;
 
 
 # 6. Data Visualisation & Dashboard Development (Tableau)
@@ -88,9 +73,17 @@ Tableau was used to develop visualisations representing the distribution of stud
 
 The dashboard combines five visualisation sections to provide an overview of the student dataset in a single view.
 
+| Visualisation | Purpose |
+|---|---|
+| Sleep Duration & Student Count | Analyse student distribution across sleep-duration categories |
+| Study Hours & Student Count | Examine student count across different study-hour values |
+| Study Satisfaction & Student Count | Compare student distribution across satisfaction levels |
+| Academic Pressure & Student Count | Analyse student distribution across academic pressure levels |
+| Financial Stress & Student Count | Examine student distribution across financial stress levels |
+
 ### Dashboard Screenshot
 
-![Student Count Analysis]()
+![Student Count Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/Student%20Count%20Analysis%20Dashboard.png)
 
 
 # 7. Individual Charts & Visualisations
@@ -101,7 +94,7 @@ This section contains individual screenshots of the charts created in Tableau. E
 
 Displays the number of students across four sleep-duration categories.
 
-![Sleep Duration Analysis]()
+![Sleep Duration Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/SD%20%26%20SC.png)
 
 **Key Observation:** The 7–8 hours and more than 8 hours categories have the highest counts, with 128 students each.
 
@@ -109,7 +102,7 @@ Displays the number of students across four sleep-duration categories.
 
 Illustrates the distribution of students based on their daily study hours, ranging from 0 to 12 hours.
 
-![Study Hours Analysis]()
+![Study Hours Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/SH%20%26%20SC.png)
 
 **Key Observation:** The highest student count is observed at 10 study hours, with 53 students.
 
@@ -117,7 +110,7 @@ Illustrates the distribution of students based on their daily study hours, rangi
 
 Represents the number of students across five study satisfaction levels.
 
-![Study Satisfaction Analysis]()
+![Study Satisfaction Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/SS%20%26%20SC.png)
 
 **Key Observation:** Satisfaction level 4 has the highest student count (116), followed by level 3 (103).
 
@@ -125,7 +118,7 @@ Represents the number of students across five study satisfaction levels.
 
 Shows the distribution of students according to their academic pressure levels.
 
-![Academic Pressure Analysis]()
+![Academic Pressure Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/AP%26%20SC.png)
 
 **Key Observation:** Academic pressure level 3 has the highest student count, with 125 students.
 
@@ -133,7 +126,7 @@ Shows the distribution of students according to their academic pressure levels.
 
 Illustrates the distribution of students across five financial stress levels.
 
-![Financial Stress Analysis]()
+![Financial Stress Analysis](https://github.com/pcofficial29/Student-Depression-Data-Analysis/blob/main/FS%20%26%20SC.png)
 
 **Key Observation:** Financial stress level 1 has the highest student count (110).
 
@@ -182,25 +175,18 @@ The project was completed through the following stages:
 
 # 10. Skills Demonstrated
 
-- Data Cleaning and Data Preparation
 
-- SQL Queries and Data Transformation
-
-- Database Management
-
-- Exploratory Data Analysis (EDA)
-
-- Aggregate Functions and GROUP BY
-
-- CASE Statements and Conditional Logic
-
-- Data Visualisation
-
-- Tableau Dashboard Development
-
-- Data Interpretation and Analytical Thinking
-
-- Data Storytelling
+| Skill | Application |
+|---|---|
+| Microsoft Excel | Dataset inspection and understanding |
+| SQL | Data cleaning, transformation, and querying |
+| Database Management | Database creation and data handling |
+| Exploratory Data Analysis | Analysing distributions and identifying patterns |
+| Aggregate Functions | Using COUNT() and GROUP BY |
+| Conditional Logic | Using CASE statements for age categorisation |
+| Data Visualisation | Creating charts and graphical representations |
+| Tableau | Dashboard development and data storytelling |
+| Analytical Thinking | Interpreting data and communicating findings |
 
 # 11. Project Disclaimer
 
