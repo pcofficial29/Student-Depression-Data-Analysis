@@ -74,6 +74,157 @@ SELECT *
 FROM [dbo].[Depression+Student+Dataset];
 ```
 
+### 5.2 Gender Column Cleaning
+
+```SELECT Gender, COUNT(*)
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Gender;
+
+UPDATE [dbo].[Depression+Student+Dataset]
+SET Gender = 'F'
+WHERE Gender = 'Female';
+
+UPDATE [dbo].[Depression+Student+Dataset]
+SET Gender = 'M'
+WHERE Gender = 'Male';
+
+SELECT Gender, COUNT(*)
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Gender;
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset]
+WHERE Gender IS NULL;
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset]
+WHERE Gender = '';
+```
+
+### 5.3 Age Column Analysis and Age Group Creation 
+
+```SELECT Age, COUNT(*) AS Age_Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Age;
+
+ALTER TABLE [dbo].[Depression+Student+Dataset]
+ADD Age_Group VARCHAR(MAX);
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+
+UPDATE [dbo].[Depression+Student+Dataset]
+SET Age_Group =
+CASE
+    WHEN Age BETWEEN 18 AND 24 THEN 'A1'
+    WHEN Age BETWEEN 25 AND 30 THEN 'A2'
+    ELSE 'A3'
+END;
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+
+SELECT Age_Group, COUNT(*)
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Age_Group;
+```
+
+### 5.4 Column Distribution Analysis
+Used SQL aggregate functions and GROUP BY statements to understand the distribution of different variables.
+
+```SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+
+SELECT *
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME LIKE 'Depression+Student+Dataset';
+
+SELECT Academic_Pressure, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Academic_Pressure;
+
+SELECT Study_Satisfaction, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Study_Satisfaction;
+
+SELECT Sleep_Duration, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Sleep_Duration;
+
+SELECT Dietary_Habits, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Dietary_Habits;
+
+SELECT Have_you_ever_had_suicidal_thoughts, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Have_you_ever_had_suicidal_thoughts;
+
+SELECT Study_Hours, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Study_Hours;
+
+SELECT Financial_Stress, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Financial_Stress;
+
+SELECT Family_History_of_Mental_Illness, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Family_History_of_Mental_Illness;
+
+SELECT Depression, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Depression;
+```
+
+### 5.5 Adding an Index Column
+Created an additional identity column to assign a unique sequential number to each record.
+
+```SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+
+ALTER TABLE [dbo].[Depression+Student+Dataset]
+ADD Index_Column INT IDENTITY(1,1);
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+```
+
+### 5.6 Depression Column Transformation
+Changed the data type of the Depression column and standardised its values.
+
+- 0 → No
+
+- 1 → Yes
+
+```SELECT *
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME LIKE 'Depression+Student+Dataset';
+
+ALTER TABLE [Depression+Student+Dataset]
+ALTER COLUMN Depression VARCHAR(MAX);
+
+UPDATE [dbo].[Depression+Student+Dataset]
+SET Depression = 'No'
+WHERE Depression = '0';
+
+UPDATE [dbo].[Depression+Student+Dataset]
+SET Depression = 'Yes'
+WHERE Depression = '1';
+
+SELECT *
+FROM [dbo].[Depression+Student+Dataset];
+
+SELECT Depression, COUNT(*) AS Count
+FROM [dbo].[Depression+Student+Dataset]
+GROUP BY Depression;
+```
+
+### 5.7 Database Server Information
+
+Retrieved the SQL Server instance name for database environment verification.
+
+```SELECT @@SERVERNAME AS ServerName;```
+
 
 # 6. Data Visualisation & Dashboard Development (Tableau)
 
