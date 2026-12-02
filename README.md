@@ -88,7 +88,9 @@ Tableau was used to develop visualisations representing the distribution of stud
 
 The dashboard combines five visualisation sections to provide an overview of the student dataset in a single view.
 
-### 6.2 Dashboard Screenshot
+### Dashboard Screenshot
+
+![Student Count Analysis]()
 
 
 # 7. Individual Charts & Visualisations
@@ -99,7 +101,7 @@ This section contains individual screenshots of the charts created in Tableau. E
 
 Displays the number of students across four sleep-duration categories.
 
-
+![Sleep Duration Analysis]()
 
 **Key Observation:** The 7–8 hours and more than 8 hours categories have the highest counts, with 128 students each.
 
@@ -107,7 +109,7 @@ Displays the number of students across four sleep-duration categories.
 
 Illustrates the distribution of students based on their daily study hours, ranging from 0 to 12 hours.
 
-
+![Study Hours Analysis]()
 
 **Key Observation:** The highest student count is observed at 10 study hours, with 53 students.
 
@@ -115,7 +117,7 @@ Illustrates the distribution of students based on their daily study hours, rangi
 
 Represents the number of students across five study satisfaction levels.
 
-
+![Study Satisfaction Analysis]()
 
 **Key Observation:** Satisfaction level 4 has the highest student count (116), followed by level 3 (103).
 
@@ -123,7 +125,7 @@ Represents the number of students across five study satisfaction levels.
 
 Shows the distribution of students according to their academic pressure levels.
 
-
+![Academic Pressure Analysis]()
 
 **Key Observation:** Academic pressure level 3 has the highest student count, with 125 students.
 
@@ -131,7 +133,7 @@ Shows the distribution of students according to their academic pressure levels.
 
 Illustrates the distribution of students across five financial stress levels.
 
-
+![Financial Stress Analysis]()
 
 **Key Observation:** Financial stress level 1 has the highest student count (110).
 
@@ -200,4 +202,21 @@ The project was completed through the following stages:
 
 - Data Storytelling
 
-11. Project Disclaimer
+# 11. Project Disclaimer
+
+This project is developed solely for educational, analytical, and portfolio purposes. The analysis is based on the available student depression dataset and focuses on exploring patterns and distributions across demographic, academic, lifestyle, and financial factors.
+
+The findings represent observations from the dataset and should not be considered medical advice, clinical assessments, or professional mental health diagnoses. The visualisations illustrate student count distributions and do not establish direct or causal relationships between the examined factors and depression.
+
+The results should therefore be interpreted within the scope and limitations of the available dataset and should not be generalised to the entire student population.
+
+
+# Connect
+
+I am continuously developing my skills in Data Analytics, Business Intelligence, and Data Visualization.
+
+Feel free to explore this project, share your feedback, or connect with me.
+
+**LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/prema-chowdhury-aab8483a6)
+
+**GitHub:** [My GitHub Profile](https://github.com/pcofficial29)
