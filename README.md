@@ -68,7 +68,8 @@ SQL Server Management Studio was used to clean, transform, and explore the datas
 
 ### 5.1 Database Creation and Data Inspection
 
-```CREATE DATABASE [Tableau Project 1];
+```
+CREATE DATABASE [Tableau Project 1];
 USE [Tableau Project 1];
 SELECT *
 FROM [dbo].[Depression+Student+Dataset];
@@ -76,7 +77,8 @@ FROM [dbo].[Depression+Student+Dataset];
 
 ### 5.2 Gender Column Cleaning
 
-```SELECT Gender, COUNT(*)
+```
+SELECT Gender, COUNT(*)
 FROM [dbo].[Depression+Student+Dataset]
 GROUP BY Gender;
 
@@ -103,7 +105,8 @@ WHERE Gender = '';
 
 ### 5.3 Age Column Analysis and Age Group Creation 
 
-```SELECT Age, COUNT(*) AS Age_Count
+```
+SELECT Age, COUNT(*) AS Age_Count
 FROM [dbo].[Depression+Student+Dataset]
 GROUP BY Age;
 
@@ -132,7 +135,8 @@ GROUP BY Age_Group;
 ### 5.4 Column Distribution Analysis
 Used SQL aggregate functions and GROUP BY statements to understand the distribution of different variables.
 
-```SELECT *
+```
+SELECT *
 FROM [dbo].[Depression+Student+Dataset];
 
 SELECT *
@@ -179,7 +183,8 @@ GROUP BY Depression;
 ### 5.5 Adding an Index Column
 Created an additional identity column to assign a unique sequential number to each record.
 
-```SELECT *
+```
+SELECT *
 FROM [dbo].[Depression+Student+Dataset];
 
 ALTER TABLE [dbo].[Depression+Student+Dataset]
@@ -196,7 +201,8 @@ Changed the data type of the Depression column and standardised its values.
 
 - 1 → Yes
 
-```SELECT *
+```
+SELECT *
 FROM INFORMATION_SCHEMA.COLUMNS
 WHERE TABLE_NAME LIKE 'Depression+Student+Dataset';
 
@@ -223,8 +229,9 @@ GROUP BY Depression;
 
 Retrieved the SQL Server instance name for database environment verification.
 
-```SELECT @@SERVERNAME AS ServerName;```
-
+```
+SELECT @@SERVERNAME AS ServerName;
+```
 
 # 6. Data Visualisation & Dashboard Development (Tableau)
 
